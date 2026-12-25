@@ -1,0 +1,28 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+  background: linear-gradient(160deg, #0f172a, #1e3a5f);
+  color: #f8fafc;
+  min-height: 100vh;
+}
+.page { max-width: 960px; margin: 0 auto; padding: 64px 20px 40px; text-align: center; }
+.version { color: #fbbf24; letter-spacing: 0.2em; }
+.hero h1 { font-size: clamp(48px, 10vw, 88px); margin: 8px 0; letter-spacing: 0.12em; }
+.subtitle { color: #cbd5e1; font-size: 18px; }
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+  margin: 48px 0;
+  text-align: left;
+}
+.card {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 16px;
+  padding: 24px;
+}
+.card h2 { margin: 0 0 8px; }
+.field { color: #fbbf24; margin: 0 0 12px; }
+footer { color: #94a3b8; }
